@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+pymongo
+python-jose[cryptography]
+pwdlib[argon2]
+email-validator
